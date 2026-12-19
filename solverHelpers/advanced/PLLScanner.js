@@ -16,20 +16,21 @@ class PLLScanner {
      * , a side is a letters sequences corresponding to the colors
      */
     scanPLL(cube){
-        let result = "";
+        let result = [];
         for(let elem of cube.front[0])
-            result += this.hmap[elem];
-        result += "_";
+            result.push(this.hmap[elem]);
+        result.push("_");
         for(let elem of cube.right[0])
-            result += this.hmap[elem];
-        result += "_";
+            result.push(this.hmap[elem]);
+        result.push("_");
         for(let elem of cube.back[0])
-            result += this.hmap[elem];
-        result += "_";
+            result.push(this.hmap[elem]);
+        result.push("_");
         for(let elem of cube.left[0])
-            result += this.hmap[elem];
-        return result;
+            result.push(this.hmap[elem]);
+        return result.join("");
     }
+    
 }
 
 export default PLLScanner;

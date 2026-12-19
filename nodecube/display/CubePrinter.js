@@ -16,27 +16,27 @@ class CubePrinter {
     }
 
     _rowUpDown(row){
-        let content = "";
+        let content = [];
         for(let i=0; i<row.length; i++)
-            content += " ";
+            content.push(" ");
         for(let elem of row)
-            content += this.dictColors[elem];
-        content += "\n";
-        return content;
+            content.push(this.dictColors[elem]);
+        content.push("\n");
+        return content.join("");
     }
 
     _rowLFRB(rowL, rowF, rowR, rowB){
-        let content = "";
+        let content = [];
         for(let elem of rowL)
-            content += this.dictColors[elem];
+            content.push(this.dictColors[elem]);
         for(let elem of rowF)
-            content += this.dictColors[elem];
+            content.push(this.dictColors[elem]);
         for(let elem of rowR)
-            content += this.dictColors[elem];
+            content.push(this.dictColors[elem]);
         for(let elem of rowB)
-            content += this.dictColors[elem];
-        content += "\n";
-        return content;
+            content.push(this.dictColors[elem]);
+        content.push("\n");
+        return content.join("");
     }
 
     /**
@@ -45,14 +45,14 @@ class CubePrinter {
      */
     print(cube){
         try{
-            let content = "";
+            let content = [];
             for(let i=0;i<cube.up.length; i++)
-                content += this._rowUpDown(cube.up[i]);
+                content.push(this._rowUpDown(cube.up[i]));
             for(let i=0; i<cube.up.length; i++)
-                content += this._rowLFRB(cube.left[i], cube.front[i], cube.right[i], cube.back[i]);
+                content.push(this._rowLFRB(cube.left[i], cube.front[i], cube.right[i], cube.back[i]));
             for(let i=0;i<cube.up.length; i++)
-                content += this._rowUpDown(cube.down[i]);
-            console.log(content);
+                content.push(this._rowUpDown(cube.down[i]));
+            console.log(content.join(""));
         } catch(error){
             throw new CubePrinterException();
         }

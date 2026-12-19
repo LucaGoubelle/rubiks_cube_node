@@ -6,13 +6,13 @@ class CrownCaster {
      * Cast color value to binary string, based on yellow or not color
      */
     cast(crown){
-        let result = "";
+        let result = [];
         for(let row of crown){
             for(let elem of row)
-                result += (elem=="yellow") ? "1" : "0";
-            result += "_";
+                result.push((elem=="yellow") ? "1" : "0");
+            result.push("_");
         }
-        return result;
+        return result.join("");
     }
     
 }

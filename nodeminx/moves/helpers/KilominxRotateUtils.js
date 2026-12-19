@@ -1,3 +1,4 @@
+// @author: LucaGoubelle
 
 class KilominxRotateUtils {
     genEmptyFace(){

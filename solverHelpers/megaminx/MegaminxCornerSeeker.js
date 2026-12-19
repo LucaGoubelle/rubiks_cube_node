@@ -1,3 +1,4 @@
+// @author: LucaGoubelle
 import MegaminxScanner from "./MegaminxScanner.js";
 
 class MegaminxCornerSeeker {
@@ -9,7 +10,6 @@ class MegaminxCornerSeeker {
     /**
      * Seek for a corner on the minx puzzle
      *  based on posibilities (combinaison of colors)
-     * @author: LucaGoubelle
      */
     seekCorner(minx, posibilities){
         let targetedOrient = "";
@@ -24,6 +24,7 @@ class MegaminxCornerSeeker {
         }
         return targetedOrient+"::"+targetedColors;
     }
+
 }
 
 export default MegaminxCornerSeeker;

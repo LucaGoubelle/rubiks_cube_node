@@ -1,9 +1,9 @@
+// @author: LucaGoubelle
 import RotateUtils from "./helpers/RotateUtils.js";
 
 /**
  * Representing Standards moves of cube object (U, D, L, R, F...),
  * a rotation of the specified face 
- * @author: LucaGoubelle
  */
 class STDMoves {
     moveU(cube){

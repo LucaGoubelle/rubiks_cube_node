@@ -1,3 +1,4 @@
+// @author: LucaGoubelle
 import AxisMoves from "./AxisMoves.js";
 import STDMoves from "./STDMoves.js";
 import WMoves from "./WMoves.js";
@@ -14,7 +15,6 @@ class Mover {
     /**
      * Turn the cube with a specific move from WCA Universal notation,
      * return the altered cube
-     * @author: LucaGoubelle
      */
     simpleMove(cube, mv){
         try{
@@ -47,7 +47,6 @@ class Mover {
     /**
      * Turn the cube with multiple moves contained in string,
      * return the altered cube
-     * @author: LucaGoubelle
      */
     multiMoves(cube, mvs){
         try {

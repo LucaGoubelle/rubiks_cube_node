@@ -1,3 +1,4 @@
+// @author: LucaGoubelle
 import CrownScanner from "../CrownScanner.js";
 import CrownCaster from "../CrownCaster.js";
 
@@ -11,7 +12,6 @@ class OLLScanner {
     /**
      * Scan the OLL (Orienting Last Layer) config, 
      * return a crown (array of str binary value) focused on yellow color
-     * @author: LucaGoubelle
      */
     scanOLL(cube){
         let crown = this.scanner.scanCrown(cube);

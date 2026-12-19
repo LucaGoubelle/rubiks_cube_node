@@ -1,13 +1,14 @@
+// @author: LucaGoubelle
 import Cube3x3Scanner from "../scanners/Cube3x3Scanner.js"
 
 class Edge3Seeker {
+
     constructor(){
         this.scanner = new Cube3x3Scanner();
     }
 
     /**
      * Seek a specific edge on cube by posibilities
-     * @author: LucaGoubelle
      */
     seekEdge(cube, posibilities){
         let targetedOrient = "";
@@ -22,6 +23,7 @@ class Edge3Seeker {
         }
         return targetedOrient+"::"+targetedColor;
     }
+
 }
 
 export default Edge3Seeker;

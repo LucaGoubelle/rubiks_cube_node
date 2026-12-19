@@ -1,3 +1,5 @@
+// @author: LucaGoubelle
+
 /**
  * mother abstract class for minx puzzles (dodecahedrons)
  */

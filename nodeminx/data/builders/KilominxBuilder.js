@@ -1,9 +1,9 @@
+// @author: LucaGoubelle
 import Kilominx from '../models/Kilominx.js';
 
 /**
  * Implementation of Kilominx builder object,
  * generate a virgin puzzle (all clear)
- * @author: LucaGoubelle
  */
 class KilominxBuilder {
 

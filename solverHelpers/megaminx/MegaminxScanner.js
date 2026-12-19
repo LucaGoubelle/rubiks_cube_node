@@ -1,8 +1,8 @@
+// @author: LucaGoubelle
 
 class MegaminxScanner {
     /**
      * Scan a specific center and return the color of this one
-     * @author: Luca Goubelle 
      */
     scanCenter(minx, orient){
         let hmap = {
@@ -24,7 +24,6 @@ class MegaminxScanner {
 
     /**
      * Scan a specific edge and return the colors of this one
-     * @author: Luca Goubelle 
      */
     scanEdge(minx, orient){
         let hmap = {
@@ -40,7 +39,6 @@ class MegaminxScanner {
 
     /**
      * Scan a specific corner and return the colors of this one
-     * @author: Luca Goubelle 
      */
     scanCorner(minx, orient){
         let hmap = {
@@ -56,7 +54,6 @@ class MegaminxScanner {
 
     /**
      * Scan all the edges of minx, return a map of orients => colors
-     * @author: LucaGoubelle
      */
     scanEdges(minx){
         return {
@@ -71,7 +68,6 @@ class MegaminxScanner {
 
     /**
      * Scan all the corners on minx, return a map of orients => colors
-     * @author: LucaGoubelle
      */
     scanCorners(minx){
         return {
@@ -82,6 +78,7 @@ class MegaminxScanner {
             "up_backLeft_backRight": this.scanCorner(minx, "up_backLeft_backRight")
         }
     }
+
 }
 
 export default MegaminxScanner;

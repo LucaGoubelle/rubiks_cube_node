@@ -1,3 +1,4 @@
+// @author: LucaGoubelle
 
 class Scrambler {
     constructor() {
@@ -9,7 +10,6 @@ class Scrambler {
 
     /**
      * Scrambling standard rubiks cube
-     * @author: LucaGoubelle
      */
     scrambleCube(cube){
         //todo: implement this method
@@ -18,7 +18,6 @@ class Scrambler {
 
     /**
      * Scrambling big rubiks cube (>=4x4)
-     * @author: LucaGoubelle
      */
     scrambleBigCube(cube){
         //todo: implement this method
@@ -27,7 +26,6 @@ class Scrambler {
 
     /**
      * Scrambling huge rubiks cube (>=6x6)
-     * @author: LucaGoubelle
      */
     scrambleHugeCube(cube){
         //todo: implement this method

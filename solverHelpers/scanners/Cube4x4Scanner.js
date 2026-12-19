@@ -1,10 +1,10 @@
+// @author: LucaGoubelle
 import Cube3x3Scanner from "./Cube3x3Scanner.js";
 
 class Cube4x4Scanner extends Cube3x3Scanner {
 
     /**
      * Scan a center on a 4x4 cube, return the string (color) of center
-     * @author: LucaGoubelle
      */
     scanCenter(cube, orient, coord){
         let hmap = {};
@@ -21,7 +21,6 @@ class Cube4x4Scanner extends Cube3x3Scanner {
 
     /**
      * Scan an edge on a 4x4 cube, return the string (colors of edge) value
-     * @author: LucaGoubelle
      */
     scanEdge(cube, orient){
         let hmap = {};
@@ -55,6 +54,7 @@ class Cube4x4Scanner extends Cube3x3Scanner {
 
         return (orient in hmap) ? hmap[orient] : "???";
     }
+
 }
 
 export default Cube4x4Scanner;

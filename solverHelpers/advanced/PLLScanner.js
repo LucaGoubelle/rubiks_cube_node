@@ -1,5 +1,7 @@
+// @author: LucaGoubelle
 
 class PLLScanner {
+
     constructor(){
         this.hmap = {
             "blue": "B",
@@ -12,7 +14,6 @@ class PLLScanner {
     /**
      * Scan a  PLL (Permutation Last Layer) config, return a string containing the sides of the crown
      * , a side is a letters sequences corresponding to the colors
-     * @author: LucaGoubelle
      */
     scanPLL(cube){
         let result = "";

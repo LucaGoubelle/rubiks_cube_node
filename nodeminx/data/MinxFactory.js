@@ -1,3 +1,4 @@
+// @author: LucaGoubelle
 import KilominxBuilder from './builders/KilominxBuilder.js';
 import MegaminxBuilder from './builders/MegaminxBuilder.js';
 import MinxBuilderException from '../exceptions/MinxBuilderException.js';
@@ -5,7 +6,6 @@ import MinxBuilderException from '../exceptions/MinxBuilderException.js';
 /**
  * An implementation of a data model (Minxs) factory.
  * Provide a full puzzle for each type of puzzle (string) in parametter
- * @author: LucaGoubelle
  */
 class MinxFactory {
 
@@ -18,7 +18,6 @@ class MinxFactory {
      * Create a puzzle with the puzzleType string argument,
      * create a megaminx by default, Throw an MinxBuilderException 
      * if param puzzleType is not a string
-     * @author: LucaGoubelle
      */
     make(puzzleType){
         try{

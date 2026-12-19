@@ -1,4 +1,4 @@
-
+// @author: LucaGoubelle
 
 class MegaminxRotateUtils {
     genEmptyFace(){

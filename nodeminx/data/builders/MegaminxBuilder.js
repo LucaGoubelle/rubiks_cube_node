@@ -1,9 +1,9 @@
+// @author: LucaGoubelle
 import Megaminx from '../models/Megaminx.js';
 
 /**
  * Implementation of Megaminx builder object,
  * generate a virgin puzzle (all clear)
- * @author: LucaGoubelle
  */
 class MegaminxBuilder {
 

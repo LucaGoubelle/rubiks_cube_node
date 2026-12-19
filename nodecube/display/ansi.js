@@ -1,8 +1,7 @@
-
+// @author: LucaGoubelle
 
 /**
  * A litteral object for colors code in console
- * @author: LucaGoubelle
  */
 const ANSI = {
 	RESET: "\x1b[0m",

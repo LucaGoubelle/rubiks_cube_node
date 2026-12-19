@@ -1,8 +1,8 @@
+// @author: LucaGoubelle
 
 /**
  * Representing Wholes moves of cube object (Uw, Dw, Lw, Rw, Fw...),
  * a rotation of the specified face plus the number of layer involved.
- * @author: LucaGoubelle
  */
 class WMoves {
     moveUw(cube, nbLayers=2){

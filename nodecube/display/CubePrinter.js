@@ -1,7 +1,9 @@
+// @author: LucaGoubelle
 import ANSI from './ansi.js';
 import CubePrinterException from '../exceptions/CubePrinterException.js';
 
 class CubePrinter {
+    
     constructor(){
         this.dictColors = {
             green: ANSI.BG_GREEN+" "+ANSI.RESET,
@@ -12,6 +14,7 @@ class CubePrinter {
             white: ANSI.BG_WHITE+" "+ANSI.RESET
         };
     }
+
     _rowUpDown(row){
         let content = "";
         for(let i=0; i<row.length; i++)
@@ -39,7 +42,6 @@ class CubePrinter {
     /**
      * Print a rubiks cube in 2D context inside a console,
      * Throw a CubePrinterException if a bad cube object is passed in parametters
-     * @author: LucaGoubelle 
      */
     print(cube){
         try{

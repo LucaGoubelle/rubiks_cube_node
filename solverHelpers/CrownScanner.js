@@ -1,5 +1,7 @@
+// @author: LucaGoubelle
 
 class CrownScanner {
+
     _scanBackOfCrown(cube){
         let size = cube.up.length;
         let row = [];
@@ -28,7 +30,6 @@ class CrownScanner {
 
     /**
      * Scan the top crown, then return a crown ( string[][] colors )
-     * @author: LucaGoubelle
      */
     scanCrown(cube){
         let result = [];
@@ -40,6 +41,7 @@ class CrownScanner {
 
         return result;
     }
+
 }
 
 export default CrownScanner;

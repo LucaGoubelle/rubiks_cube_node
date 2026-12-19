@@ -1,7 +1,7 @@
+// @author: LucaGoubelle
 
 /**
  * Standard + Advanced Algorithms for Rubiks Cube
- * @author: LucaGoubelle
  */
 class CubeAlgorithms {
     // BASICS

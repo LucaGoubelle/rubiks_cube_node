@@ -1,3 +1,4 @@
+// @author: LucaGoubelle
 import KilominxScanner from "./KilominxScanner.js";
 
 class KilominxCornerSeeker {
@@ -9,7 +10,6 @@ class KilominxCornerSeeker {
     /**
      * Seek for a corner on the minx puzzle
      *  based on posibilities (combinaison of colors)
-     * @author: LucaGoubelle
      */
     seekCorner(minx, posibilities){
         let targetedOrient = "";

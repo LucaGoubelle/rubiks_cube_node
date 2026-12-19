@@ -1,3 +1,4 @@
+// @author: LucaGoubelle
 import Cube from './Cube.js';
 import CubeBuilderException from '../exceptions/CubeBuilderException.js';
 
@@ -5,7 +6,6 @@ class CubeBuilder {
     /**
      * Create a cube's face with face's size 
      * and containing element in param, return Array of Array of hex string
-     * @Author LucaGoubelle
      */
     _createFace(size, elem){
         let face = [];
@@ -22,7 +22,6 @@ class CubeBuilder {
     /**
      * Build an instance of a virgin rubiks cube, which means
      * a full colored cube...
-     * @Author LucaGoubelle
      */
     build(size){
         try{
@@ -39,6 +38,7 @@ class CubeBuilder {
         }
         
     }
+    
 }
 
 export default CubeBuilder;

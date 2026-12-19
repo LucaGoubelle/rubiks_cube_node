@@ -1,3 +1,4 @@
+// @author: LucaGoubelle
 import MegaminxAxisMoves from "./MegaminxAxisMoves.js";
 import MegaminxULRFMoves from "./MegaminxULRFMoves.js";
 import MegaminxScrambleMoves from "./MegaminxScrambleMoves.js";

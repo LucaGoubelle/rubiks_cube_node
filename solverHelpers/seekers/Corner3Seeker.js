@@ -1,13 +1,14 @@
+// @author: LucaGoubelle
 import Cube3x3Scanner from "../scanners/Cube3x3Scanner.js";
 
 class Corner3Seeker {
+
     constructor(){
         this.scanner = new Cube3x3Scanner();
     }
     
     /**
      * Seek a specific corner on cube by posibilities
-     * @author: LucaGoubelle
      */
     seekCorner(cube, posibilities){
         let targetedOrient = "";
@@ -22,6 +23,7 @@ class Corner3Seeker {
         }
         return targetedOrient+"::"+targetedColors;
     }
+
 }
 
 export default Corner3Seeker;

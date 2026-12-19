@@ -1,5 +1,7 @@
+// @author: LucaGoubelle
 
 class ColorDetector {
+    
     detectColorOnFace(face, color){
         let result = [];
         let size = face.length;
@@ -28,6 +30,7 @@ class ColorDetector {
         let cond3 = results.include(colors[2]);
         return cond1 && cond2 && cond3;
     }
+
 }
 
 export default ColorDetector;

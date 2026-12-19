@@ -1,3 +1,4 @@
+// @author: LucaGoubelle
 
 class KilominxScrambleMoves {
     moveDPP(minx){return minx;}

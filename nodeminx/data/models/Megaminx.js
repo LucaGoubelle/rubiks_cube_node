@@ -1,9 +1,9 @@
+// @author: LucaGoubelle
 import Minx from "./Minx.js";
 
 /**
  * Implementation of Megaminx data object,
  * with all faces of the puzzle
- * @author: LucaGoubelle
  */
 class Megaminx extends Minx {
 

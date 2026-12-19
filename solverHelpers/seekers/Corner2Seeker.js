@@ -1,3 +1,4 @@
+// @author: LucaGoubelle
 import Cube2x2Scanner from "../scanners/Cube2x2Scanner";
 
 class Corner2Seeker {
@@ -8,7 +9,6 @@ class Corner2Seeker {
     
     /**
      * Seek a specific corner on cube by posibilities
-     * @author: LucaGoubelle
      */
     seekCorner(cube, posibilities){
         let targetedOrient = "";
@@ -23,6 +23,7 @@ class Corner2Seeker {
         }
         return targetedOrient+"::"+targetedColors;
     }
+
 }
 
 export default Corner2Seeker;

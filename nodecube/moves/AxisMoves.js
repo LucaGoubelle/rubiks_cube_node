@@ -1,9 +1,9 @@
+// @author: LucaGoubelle
 import RotateUtils from "./helpers/RotateUtils.js";
 
 /**
  * Representing Axis moves of cube object (x, y, z),
  * a rotation of the full puzzle depending on the specified axis
- * @author: LucaGoubelle
  */
 class AxisMoves {
     moveY(cube){

@@ -1,3 +1,4 @@
+// @author: LucaGoubelle
 
 class KilominxAxisMoves {
     moveX(minx){

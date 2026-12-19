@@ -1,8 +1,8 @@
+// @author: LucaGoubelle
 
 class KilominxScanner {
     /**
      * Scan a corner and return the colors
-     * @author: LucaGoubelle
      */
     scanCorner(minx, orient){
         //todo: implement other cases
@@ -16,7 +16,6 @@ class KilominxScanner {
     /**
      * Scan all the corners on Kilominx, 
      * return a map of orients => colors
-     * @author: LucaGoubelle 
      */
     scanCorners(minx){
         return {
@@ -24,6 +23,7 @@ class KilominxScanner {
             "up_front_right": this.scanCorner(minx, "up_front_right")
         };
     }
+
 }
 
 export default KilominxScanner;

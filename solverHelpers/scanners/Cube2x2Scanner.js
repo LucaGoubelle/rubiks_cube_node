@@ -1,9 +1,9 @@
+// @author: LucaGoubelle
 
 class Cube2x2Scanner {
 
     /**
      * Scan a cube's corner, then return a string (colors of corner)
-     * @author: LucaGoubelle
      */
     scanCorner(cube, orient){
         let hmap = {};
@@ -24,7 +24,6 @@ class Cube2x2Scanner {
 
     /**
      * Scan all the corners of a cube, then return a map of <string(orients), string(colors)>
-     * @author: LucaGoubelle
      */
     scanCorners(cube){
         let hmap = {};
@@ -39,6 +38,7 @@ class Cube2x2Scanner {
         hmap["down_back_left"] = this.scanCorner(cube, "down_back_left");
         return hmap;
     }
+
 }
 
 export default Cube2x2Scanner;

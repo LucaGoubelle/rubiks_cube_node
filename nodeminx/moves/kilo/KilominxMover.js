@@ -1,3 +1,4 @@
+// @author: LucaGoubelle
 import KilominxAxisMoves from "./KilominxAxisMoves.js";
 import KilominxULRFMoves from "./KilominxULRFMoves.js";
 import KilominxScrambleMoves from "./KilominxScrambleMoves.js";

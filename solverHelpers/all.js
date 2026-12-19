@@ -1,3 +1,4 @@
+// @author: LucaGoubelle
 import CrownScanner from './CrownScanner.js';
 import CubeAlgorithms from './CubeAlgorithms.js';
 import Cube2x2Scanner from './scanners/Cube2x2Scanner.js';

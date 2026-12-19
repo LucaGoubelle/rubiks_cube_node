@@ -1,9 +1,9 @@
+// @author: LucaGoubelle
 
 class CrownCaster {
 
     /**
      * Cast color value to binary string, based on yellow or not color
-     * @author: LucaGoubelle
      */
     cast(crown){
         let result = "";

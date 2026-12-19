@@ -1,0 +1,10 @@
+- implement moves logics (megaminx)
+v - bind moves in CubeMover
+
+v - implement minx factory
+v - start implementing megaminx solver
+v - comment the code of "nodecube"
+v - comment the code of "nodeminx"
+v - add exceptions in "nodeminx"
+v - implement MoverFactory
+v - create Kilominx moves + bind

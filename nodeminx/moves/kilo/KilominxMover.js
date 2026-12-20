@@ -37,8 +37,9 @@ class KilominxMover {
             for(let mv of mvsArr)
                 minx = this.simpleMove(minx, mv);
             return minx;
-        } catch(error){
-            throw new MinxMoverException();
+        } catch(err){
+            console.error(err);
+            throw new MinxMoverException(err.message);
         }
     }
 }

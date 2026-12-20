@@ -4,9 +4,10 @@ class MinxBuilderException extends Error {
     /** 
     * Exception to play during the instanciation of a Minxs object
     */
-    constructor(){
-        super("ERR: MinxBuilder wrong puzzleType arg...");
+    constructor(message="ERR: MinxBuilder wrong puzzleType arg..."){
+        super(message);
     }
+    
 }
 
 export default MinxBuilderException;

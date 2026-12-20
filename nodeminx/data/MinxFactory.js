@@ -26,8 +26,9 @@ class MinxFactory {
                 case "megaminx": return this.megaBuilder.build();
                 default: return this.megaBuilder.build();
             }
-        } catch(error){
-            throw new MinxBuilderException();
+        } catch(err){
+            console.error(err);
+            throw new MinxBuilderException(err.message);
         }
     }
 }

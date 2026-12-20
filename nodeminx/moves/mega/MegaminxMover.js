@@ -2,7 +2,6 @@
 import MegaminxAxisMoves from "./MegaminxAxisMoves.js";
 import MegaminxULRFMoves from "./MegaminxULRFMoves.js";
 import MegaminxScrambleMoves from "./MegaminxScrambleMoves.js";
-
 import MinxMoverException from "../../exceptions/MinxMoveException.js";
 
 
@@ -43,11 +42,12 @@ class MegaminxMover {
 			for(let mv of mvsArr)
 				minx = this.simpleMove(minx, mv);
 			return minx;
-		} catch (error) {
-			throw new MinxMoverException();
+		} catch (err) {
+			console.error(err);
+			throw new MinxMoverException(err.message);
 		}
-		
 	}
+
 }
 
 export default MegaminxMover;

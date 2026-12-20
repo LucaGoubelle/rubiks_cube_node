@@ -1,17 +1,32 @@
 // @author: LucaGoubelle
 
 class KilominxRotateUtils {
+
     genEmptyFace(){
         return ["","","","",""];
     }
 
     rotate(face){
-        //todo: implement this
+        let newFace = this.genEmptyFace();
+
+        newFace[0] = face[4];
+        newFace[1] = face[0];
+        newFace[2] = face[1];
+        newFace[3] = face[2];
+        newFace[4] = face[3];
+
         return face;
     }
 
     rotateAsync(face){
-        //todo: implement this
+        let newFace = this.genEmptyFace();
+
+        newFace[0] = face[1];
+        newFace[1] = face[2];
+        newFace[2] = face[3];
+        newFace[3] = face[4];
+        newFace[4] = face[0];
+
         return face;
     }
 

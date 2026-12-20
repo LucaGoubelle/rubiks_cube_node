@@ -33,8 +33,9 @@ class CubeBuilder {
                 this._createFace(size, "red"),
                 this._createFace(size, "white")
             );
-        } catch(error){
-            throw new CubeBuilderException();
+        } catch(err){
+            console.error(err)
+            throw new CubeBuilderException("ERR: Something failed in CubeBuilder.build(size)...\n"+err.message);
         }
         
     }

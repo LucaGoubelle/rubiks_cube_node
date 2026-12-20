@@ -4,8 +4,8 @@ class CubeBuilderException extends Error {
     /** 
     * Exception to play during the instanciation of a rubiks cube object
     */
-    constructor(){
-        super("ERR: CubeBuilder wrong size argument");
+    constructor(message){
+        super(message);
     }
 }
 

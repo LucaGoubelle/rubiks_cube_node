@@ -39,8 +39,9 @@ class Mover {
                 case "z": return this.axisMoves.moveZ(cube);
                 default: return cube;
             }
-        } catch(error){
-            throw new CubeMoverException();
+        } catch(err){
+            console.error(err);
+            throw new CubeMoverException("Err: Something failed in Mover.simpleMove(cube, mv)...\n"+err.message);
         }
     }
 
@@ -54,8 +55,9 @@ class Mover {
             for(let mv of moveArr)
                 cube = this.simpleMove(cube, mv);
             return cube;
-        } catch(error){
-            throw new CubeMoverException();
+        } catch(err){
+            console.error(err);
+            throw new CubeMoverException("ERR: Something failed in Mover.multiMoves(cube, mvs)...\n"+err.message);
         }
         
     }

@@ -53,10 +53,12 @@ class CubePrinter {
             for(let i=0;i<cube.up.length; i++)
                 content.push(this._rowUpDown(cube.down[i]));
             console.log(content.join(""));
-        } catch(error){
-            throw new CubePrinterException();
+        } catch(err){
+            console.error(err);
+            throw new CubePrinterException("ERR: Something failed in CubePrinter.print(cube)...\n"+err.message);
         }
     }
+    
 }
 
 export default CubePrinter;
